@@ -1,4 +1,4 @@
-## Welcome to the unity-shader-copy wiki!
+## Welcome to the Unity Shader Case Study wiki!
 
 #### LEARN & REF
 * [Unity - Rendering and Shading](https://learn.unity.com/tutorial/rendering-and-shading#)
